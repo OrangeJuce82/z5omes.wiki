@@ -12,13 +12,6 @@
 
 ---
 
-## ❓ Frequently Asked Questions
-
-- 🇬🇧 [FAQ – English](https://github.com/florianwns/z5omes/wiki/Frequently-Asked-Questions-(FAQ))
-- 🇫🇷 [FAQ – Français](https://github.com/florianwns/z5omes/wiki/Foire-Aux-Questions-(FAQ))
-
----
-
 ## 🔍 What is Z5omes?
 
 **Z5omes** is a tool for generating and visualizing *zomes* — complex geometric structures used in architecture, art, and education.
@@ -33,7 +26,28 @@ Whether you're curious, a DIYer, or a professional, Z5omes helps you bring geome
 
 ---
 
+## 🎥 Video Tutorials
+
+Explore our video tutorials to get the most out of Z5omes:
+
+- [How to create a 3D model of WizzDome with Z5omes and SketchUp](https://www.youtube.com/watch?v=53VQNznRd6g)
+- [Installation de l'application Z5omes en mode 'hors ligne'](https://www.youtube.com/watch?v=h_TQVYtJdkw)
+- [Initiation au logiciel Z5omes : Comment concevoir votre zome en 3D](https://www.youtube.com/watch?v=v1qFhmJ3jqA)
+- [Z5omes v1.0.17b01: Export au format .scad (OpenSCAD)](https://www.youtube.com/watch?v=IsRzPpjaiVk)
+
+👉 Visit our [YouTube Channel](https://www.youtube.com/@Z5omes) for more videos.
+
+---
+
+## ❓ Frequently Asked Questions
+
+- 🇬🇧 [FAQ – English](https://github.com/florianwns/z5omes/wiki/Frequently-Asked-Questions-(FAQ))
+- 🇫🇷 [FAQ – Français](https://github.com/florianwns/z5omes/wiki/Foire-Aux-Questions-(FAQ))
+
+---
+
+
 ## 📎 Learn More
 
 - [Zome on Wikipedia](https://en.wikipedia.org/wiki/Zome)
-- [Z5omes GitHub Repository](https://github.com/florianwns/z5)
+- [Z5omes GitHub Repository](https://github.com/florianwns/z5omes)
